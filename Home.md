@@ -1,8 +1,3 @@
-## Context
-Deze leertaak hoort bij sprint 8 "Server-Side Rendering". Dit is een leertaak die je individueel uitvoert voor een opdrachtgever.
-
-In het college S08W1-01-Sprintplanning-server-side-rendering wordt uitgelegd wat je moet doen. Tijdens de sprintplanning met de opdrachtgever bespreek je de opdracht.
-
 ## Doel van deze opdracht
 Je leert hoe je server-side data kunt gebruiken voor het maken van een website.
 
