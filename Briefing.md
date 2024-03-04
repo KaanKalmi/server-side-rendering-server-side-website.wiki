@@ -5,12 +5,12 @@ Notities:
 - bedrijven uit amsterdam die mbv SDG`s hun hand/footprint kunnen berekenen
 - 5 stakeholders: klanten, leveranciers, werknemers, klanten, eigenaren en financiers, omgeving
 - Niet alleen de impact van SDG`s op t bedrijf, maar ook op alle stakeholders hiermee tel je alles op voor een totale score voor t bedrijf.
-- t gaat om een negatieve en positieve impact per _RELEVANTE _ SDG
+- t gaat om een negatieve en positieve impact per _RELEVANTE_ SDG
 - Bedrijf moet op de website zn eigen score invullen en per stakeholder een stuk of 3/4 klanten kiezen die ze gaan gebruiken.
 - Bedrijven moeten kunnen inloggen en minsten 2 grote 'klanten' per Stakeholder
-- Ze moeten kijken naar op welke _RELEVANTE _ SDG`s zij de meeste impact hebben (negatief of positief)
+- Ze moeten kijken naar op welke _RELEVANTE_ SDG`s zij de meeste impact hebben (negatief of positief)
 - schaal van 5 tot en met -5 (per SDG)
-- zo heb je een score per _RELEVANTE _ sdg per stakeholder
+- zo heb je een score per _RELEVANTE_ sdg per stakeholder
 - dit telt op tot totale score en zo zie je hoe goed je scoort op de SDG
 - Je bent als team verantwoordelijk voor de backlog
 - Het is een light tool//web app
