@@ -3,13 +3,10 @@ Deze leertaak hoort bij sprint 8 "Server-Side Rendering". Dit is een leertaak di
 
 In het college S08W1-01-Sprintplanning-server-side-rendering wordt uitgelegd wat je moet doen. Tijdens de sprintplanning met de opdrachtgever bespreek je de opdracht.
 
-## Bij deze leertaak hoort de deeltaak:
-
-[The Cient - Briefing/Debriefing](https://github.com/fdnd-task/the-client-briefing-debriefing/)
 ## Doel van deze opdracht
 Je leert hoe je server-side data kunt gebruiken voor het maken van een website.
 
-### Definitions of done
+## Definitions of done
 Deze opdracht is done als:
 
 - [ ] Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
