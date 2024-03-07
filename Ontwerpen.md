@@ -6,3 +6,7 @@ Ik ga voor een monochromatic look op de website, omdat dit me gewoon het meest a
 
 > ![image](https://github.com/KaanKalmi/server-side-rendering-server-side-website/assets/144000125/c2ec88a3-99f3-43ff-b777-07070db523cf)  
 > Dit is een mooi voorbeeld
+
+
+### Mn site is te mooi..
+<img src="https://github.com/KaanKalmi/server-side-rendering-server-side-website/assets/144000125/84edfe3b-c7f4-4e54-9c42-950620a81f55" width=500px>
