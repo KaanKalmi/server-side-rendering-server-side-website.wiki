@@ -13,3 +13,5 @@ Ik ga voor een monochromatic look op de website, omdat dit me gewoon het meest a
 
 
 Foto`s als dit op landingspagina:
+
+![image](https://github.com/KaanKalmi/server-side-rendering-server-side-website/assets/144000125/8cc8a592-d212-47f8-8166-56b044dc256e)
