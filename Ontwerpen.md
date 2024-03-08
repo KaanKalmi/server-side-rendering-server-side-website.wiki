@@ -10,3 +10,6 @@ Ik ga voor een monochromatic look op de website, omdat dit me gewoon het meest a
 
 ### Mn site is te mooi..
 <img src="https://github.com/KaanKalmi/server-side-rendering-server-side-website/assets/144000125/84edfe3b-c7f4-4e54-9c42-950620a81f55" width=750px>
+
+
+Foto`s als dit op landingspagina:
