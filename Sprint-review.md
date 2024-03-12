@@ -5,5 +5,6 @@
 - Check Anna`s figma design
 - Is het scherm waar mensen dingen invullen ook de scherm waar je de gebruiker het overzicht wilt laten zien?
 - Denk na: is het een kijk scherm of invul scherm? (het kan samen hand in hand gaan)
-- De applicatie heeft maar 1 gebruiker, dus het is mogelijk om submenu`s te maken.
+- De applicatie heeft maar 1 gebruiker, dus het is mogelijk om submenu`s te maken. 
+- abstracte stakeholder is klanten en je maakt het dan concreter door te zeggen klant A, klant B etc
 - 
