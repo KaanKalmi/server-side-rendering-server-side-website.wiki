@@ -1,3 +1,9 @@
 - Database klopt
 - Data koppelingen kloppen ook
+- Denk goed na over de navigatie
+- bij stakeholders minimaal 2
+- Check Anna`s figma design
+- Is het scherm waar mensen dingen invullen ook de scherm waar je de gebruiker het overzicht wilt laten zien?
+- Denk na: is het een kijk scherm of invul scherm? (het kan samen hand in hand gaan)
+- De applicatie heeft maar 1 gebruiker, dus het is mogelijk om submenu`s te maken.
 - 
