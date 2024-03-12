@@ -1,0 +1,3 @@
+- Database klopt
+- Data koppelingen kloppen ook
+- 
