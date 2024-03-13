@@ -20,3 +20,7 @@ Foto`s als dit op landingspagina:
 Versie 1:
 
 ![image](https://github.com/KaanKalmi/server-side-rendering-server-side-website/assets/144000125/716d8742-9a5c-4bfd-9f18-2fcbab1e0017)
+
+UML diagram:
+
+![IMG_5307](https://github.com/KaanKalmi/server-side-rendering-server-side-website/assets/144000125/ec7e9c99-f28b-4b16-8373-104ae633b191)
