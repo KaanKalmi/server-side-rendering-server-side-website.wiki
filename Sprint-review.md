@@ -10,7 +10,3 @@
 - abstracte stakeholder is klanten en je maakt het dan concreter door te zeggen klant A, klant B etc
 - Rubens invul schermen zijn goed, precies zoals het hoort (moet wel refined worden nog)
 - je hoeft maar min. 3 SDG`s te kiezen
-- 
-
-### Vragen ronde
-- 
